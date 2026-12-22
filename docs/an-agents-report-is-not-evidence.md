@@ -58,11 +58,11 @@ What made it usable was separating four things that had been collapsed together.
 
 **Claimed completion.** What the agent said. Kept separate, never promoted to fact by proximity to one.
 
-Once those four were distinct, the output became reviewable. A person can scan a list of disagreements between claim and observation in a minute. Nobody reviews a flat log of 50,000 events.
+Once those four were distinct, the output became reviewable. A person can scan a list of disagreements between claim and observation in a minute. Nobody reviews a flat log of raw events.
 
 ## What showed up at scale
 
-I validated the evidence model from small controlled scenarios up to more than 50,000 observed operations.
+I validated the evidence model from small controlled scenarios upward.
 
 The headline finding is not that agents misbehave. At scale, the overwhelming majority of what an agent does is exactly what it says it does.
 

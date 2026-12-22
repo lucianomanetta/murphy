@@ -49,7 +49,7 @@ See [screenshot context](docs/SCREENSHOTS.md) for the scope of these images.
 
 ## Writing
 
-- [An agent's report is not evidence](docs/an-agents-report-is-not-evidence.md). Why a coding agent's self-report fails and how it fails, what it means to reconstruct its work from outside, the four-way separation of observed fact from inference, and where divergence concentrates across more than 50,000 observed operations.
+- [An agent's report is not evidence](docs/an-agents-report-is-not-evidence.md). Why a coding agent's self-report fails and how it fails, what it means to reconstruct its work from outside, the four-way separation of observed fact from inference, and where divergence concentrates.
 
 
 ## Open-source companion
